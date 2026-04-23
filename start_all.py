@@ -24,11 +24,12 @@ def run_script(script_name):
 
 def main():
     scripts = [
-        "rss_parser.py",
-        "tg_autoposter.py",
-        "shorts_maker.py",
-        "youtube_uploader.py"
-    ]
+    "content_generator.py",
+    "rss_parser.py",
+    "tg_autoposter.py",
+    "shorts_maker.py",
+    "youtube_uploader.py"
+ ]
     
     start_time = time.time()
     
